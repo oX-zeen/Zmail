@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# PyInstaller and packaged artifacts
+build/
+build*/
+dist/
+dist*/
+*.exe
+*.zip
+
+# Local Zmail data and secrets
+.zmail/
+accounts.json
+settings.json
+*.tmp
+*.log
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
